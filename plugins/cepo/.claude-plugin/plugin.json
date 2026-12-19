@@ -1,0 +1,8 @@
+{
+  "name": "cepo",
+  "description": "Capture decisions, find notes, plan tasks and review work using your existing Cepo.ai connection.",
+  "version": "0.1.0",
+  "author": {
+    "name": "cepo.ai"
+  }
+}

@@ -8,8 +8,8 @@
   },
   "plugins": [
     {
-      "name": "codebase-health",
-      "source": "./plugins/codebase-health"
+      "name": "cepo",
+      "source": "./plugins/cepo"
     }
   ]
 }

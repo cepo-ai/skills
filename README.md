@@ -1,36 +1,33 @@
 # Cepo skills
 
-Reusable AI skills for Claude Code and other coding agents.
+[cepo](plugins/cepo/skills/cepo/SKILL.md) helps your agent save notes, find past decisions, plan tasks, organize projects and use saved prompts in Cepo.ai.
 
-## Skills
-
-| Skill | Description |
-| --- | --- |
-| [codebase-trivia](plugins/codebase-health/skills/codebase-trivia/SKILL.md) | Interactive quizzes about your codebase, with explanations and code references. |
+The skill uses your agent's existing CEPO connection. Installing the skill alone gives it no account access. Connect CEPO through a plugin, a custom MCP server from CEPO's MCP Hub, or a connector skill that can perform the requested operations. Available features depend on that connection.
 
 ## Claude Code
 
-Start Claude Code in the project you want to use the skill with, then install:
-
 ```text
 /plugin marketplace add cepo-ai/skills
-/plugin install codebase-health@cepo-plugins
+/plugin install cepo@cepo-plugins
 ```
 
-Follow any activation instructions shown after installation, then run:
+After activation, try a read-only request.
 
 ```text
-/codebase-health:codebase-trivia
+/cepo:cepo What did we decide about the launch date? Cite the notes.
 ```
 
 ## npx skills
 
-With Node.js and npm installed, run this from your project directory:
+Run this in your project and select your agent.
 
 ```sh
-npx skills add cepo-ai/skills --skill codebase-trivia
+npx skills add cepo-ai/skills --skill cepo
 ```
 
-Choose your agent during installation, then ask it:
+## Example requests
 
-> Use codebase-trivia to quiz me on this project.
+- “Use CEPO to show my overdue tasks and what's due today.”
+- “Save this discussion as a decision record in CEPO under the Atlas project.”
+- “In CEPO, add the release tag to my launch checklist and keep its other tags.”
+- “Find my weekly review prompt in CEPO and show me which inputs it needs.”
